@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Coffee</title>
+    <title>Survey Home Page</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="bg-light">
@@ -17,11 +17,8 @@
         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
             <ul class="navbar-nav">
 
-                <li class="nav-item"><a class="nav-link" href="Coffe.html">Coffe</a></li>
-                <li class="nav-item"><a class="nav-link" href="CoffeeLand.html">CoffeeLand</a></li>
-                <li class="nav-item"><a class="nav-link" href="Cafeteria.html">Cafeteria</a></li>
-                <li class="nav-item"><a class="nav-link" href="Customer.html">Customer</a></li>
-                <li class="nav-item"><a class="nav-link" href="CustomerFeedBack.html">CustomerFeedBack</a></li>
+                <li class="nav-item"><a class="nav-link" href="SurveyServlet.html">Survey</a></li>
+
             </ul>
         </div>
     </div>
