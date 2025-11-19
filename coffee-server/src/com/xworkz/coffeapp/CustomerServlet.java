@@ -1,5 +1,10 @@
 package com.xworkz.coffeapp;
 
+import com.xworkz.coffeapp.dto.CustomerDto;
+import com.xworkz.coffeapp.impl.Customerservice;
+import com.xworkz.coffeapp.service.CustomerServiceImpl;
+
+
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
@@ -29,6 +34,18 @@ public class CustomerServlet extends HttpServlet {
         req.setAttribute("flavour",flavour);
         req.setAttribute("qty",qty);
         req.setAttribute("pay",pay);
+
+
+        CustomerDto customerDto=new CustomerDto(name,mobile,flavour,qty,pay);
+        System.out.println("CustomerDto --->"+customerDto);
+
+        Customerservice customerservice=new CustomerServiceImpl();
+        customerservice.validateAndSave((customerDto));
+
+        System.out.println(customerDto.toString());
+
+
+
 
         req.getRequestDispatcher("Customer.jsp").forward(req,resp);
         System.out.println("after request forward");

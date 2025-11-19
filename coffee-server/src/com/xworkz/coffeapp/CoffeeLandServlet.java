@@ -11,11 +11,9 @@ import java.io.IOException;
 public class CoffeeLandServlet extends HttpServlet {
 public CoffeeLandServlet(){
     System.out.println("created CoffeeLandServlet......");
-
 }
-
     @Override
-    protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+    protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
         System.out.println("Running doPost in CoffeeLandServlet");
 
         String size=req.getParameter("size");
@@ -32,8 +30,8 @@ public CoffeeLandServlet(){
         req.setAttribute("profit",profit);
         req.setAttribute("fert",fert);
 
-
-        req.getRequestDispatcher("CoffeeLand.jsp").forward(req,resp);
+        req.getRequestDispatcher("CoffeeLandResult.jsp").forward(req,resp);
         System.out.println("after request forward");
+
     }
 }
